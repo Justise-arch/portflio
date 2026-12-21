@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Persönliches IT-Portfolio">
+  <title>Julien Scharf | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#home">JS<span>.</span></a>
+    <nav>
+      <a href="#about" data-i18n="nav.about">Über mich</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#projects" data-i18n="nav.projects">Projekte</a>
+      <a href="#education" data-i18n="nav.education">Ausbildung</a>
+      <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+    </nav>
+    <div class="controls">
+      <button class="language active" data-lang="de">DE</button>
+      <button class="language" data-lang="en">EN</button>
+      <button class="language" data-lang="fr">FR</button>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Theme wechseln">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="hero.eyebrow">PERSÖNLICHES PORTFOLIO</p>
+        <h1 data-i18n="hero.title">Hallo, ich bin <span>Julien.</span></h1>
+        <p class="hero-text" data-i18n="hero.text">
+          IT-interessiert, technisch neugierig und auf dem Weg zu einem dualen Studium oder einer Ausbildung im IT-Bereich.
+        </p>
+        <div class="hero-buttons">
+          <a class="button primary" href="#projects" data-i18n="hero.projects">Meine Projekte</a>
+          <a class="button secondary" href="#contact" data-i18n="hero.contact">Kontakt</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="status-dot"></div>
+        <p data-i18n="hero.status">Aktuell</p>
+        <strong data-i18n="hero.statusText">FSJ an einer Förderschule (08/2026–07/2027)</strong>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">01</p>
+        <h2 data-i18n="about.title">Über mich</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p class="lead" data-i18n="about.lead">
+            Technik hat mich schon früh interessiert – vom ersten Handy und Notebook bis zum eigenen PC.
+          </p>
+        </div>
+        <div>
+          <p data-i18n="about.text1">
+            Ich beschäftige mich gerne damit, wie Computer, Netzwerke und Software funktionieren. Besonders spannend finde ich es, Probleme systematisch zu analysieren und praktische Lösungen zu entwickeln.
+          </p>
+          <p data-i18n="about.text2">
+            Mein Ziel ist es, nach meinem Fachabitur ein duales Studium oder eine Ausbildung im IT-Bereich zu beginnen und dort praktische Erfahrung zu sammeln.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">02</p>
+        <h2 data-i18n="skills.title">Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><span>01</span><h3 data-i18n="skills.cpp">C++</h3><p data-i18n="skills.cppText">Grundkenntnisse in der Programmierung</p></article>
+        <article class="skill-card"><span>02</span><h3 data-i18n="skills.python">Python</h3><p data-i18n="skills.pythonText">Grundkenntnisse in der Programmierung</p></article>
+        <article class="skill-card"><span>03</span><h3 data-i18n="skills.cs">Informatik</h3><p data-i18n="skills.csText">3 Jahre Informatikunterricht in der Schule</p></article>
+        <article class="skill-card"><span>04</span><h3 data-i18n="skills.german">Deutsch</h3><p data-i18n="skills.germanText">Muttersprache</p></article>
+        <article class="skill-card"><span>05</span><h3 data-i18n="skills.english">Englisch</h3><p data-i18n="skills.englishText">Fortgeschritten (B2/C1)</p></article>
+        <article class="skill-card"><span>06</span><h3 data-i18n="skills.french">Französisch</h3><p data-i18n="skills.frenchText">Grundkenntnisse (B1)</p></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">03</p>
+        <h2 data-i18n="projects.title">Projekte</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-number">01</div>
+          <div>
+            <p class="tag">WEB</p>
+            <h3 data-i18n="projects.portfolioTitle">Persönliches Portfolio</h3>
+            <p data-i18n="projects.portfolioText">Mehrsprachige Portfolio-Website mit Dark- und Light-Mode, erstellt mit HTML, CSS und JavaScript.</p>
+            <a href="projects/project1.html" class="text-link" data-i18n="projects.details">Projekt ansehen →</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">02</div>
+          <div>
+            <p class="tag">NAS</p>
+            <h3 data-i18n="projects.project2Title">Network Attached Storage</h3>
+            <p data-i18n="projects.project2Text">Eigener Server für Dateien und Bilder.</p>
+            <a href="projects/project2.html" class="text-link" data-i18n="projects.details">Projekt ansehen →</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">03</div>
+          <div>
+            <p class="tag">VPN</p>
+            <h3 data-i18n="projects.project3Title">Meinen Heimserver zu einer eigenen Cloud erweitern, mit Hilfe von WireGuard.</h3>
+            <p data-i18n="projects.project3Text">Ein WireGuard-VPN eingerichtet, um von überall auf meine Dateien zugreifen zu können.</p>
+            <a href="projects/project3.html" class="text-link" data-i18n="projects.details">Projekt ansehen →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">04</p>
+        <h2 data-i18n="education.title">Ausbildung</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-year">2016–2026</span>
+          <div><h3 data-i18n="education.schoolTitle">Fachabitur</h3><p data-i18n="education.schoolText">Gymnasium</p></div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">08/2026–07/2027</span>
+          <div><h3 data-i18n="education.currentTitle">FSJ</h3><p data-i18n="education.currentText">Einsatz an einer Förderschule – zur Vollendung des Fachabiturs</p></div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">ZIEL</span>
+          <div><h3 data-i18n="education.goalTitle">IT-Karriere</h3><p data-i18n="education.goalText">Duales Studium oder Ausbildung im IT-Bereich</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="contact-box">
+        <p class="eyebrow">05</p>
+        <h2 data-i18n="contact.title">Lass uns Kontakt aufnehmen.</h2>
+        <p data-i18n="contact.text">Du möchtest mehr über mich oder meine Projekte erfahren? Schreib mir gerne.</p>
+        <div class="contact-links">
+          <a href="mailto:julien-sc15@proton.me" class="button primary" data-i18n="contact.email">E-Mail schreiben</a>
+          <a href="https://github.com/Justise-arch" class="button secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Julien Scharf</p>
+    <p data-i18n="footer.text">Erstellt mit HTML, CSS & JavaScript.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
